@@ -9,6 +9,12 @@
   <meta property="og:title" content="Syed Najamuddin | IT & Technology Consulting">
   <meta property="og:description" content="Enterprise technology advisory, IT operations, project coordination and practical business technology solutions in Pakistan.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.najamsyed.info/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.najamsyed.info/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Syed Najamuddin","url":"https://www.najamsyed.info/","jobTitle":"IT & Technology Consultant","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressCountry":"PK"},"email":"mailto:snajm66@proton.me","telephone":"+923352417122","sameAs":["https://www.linkedin.com/in/syednajamuddin/","https://www.youtube.com/@PBIRSTalk"]}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -98,6 +104,19 @@
     .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .project{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 8px 22px #071a3609}
     .project img{width:100%;height:190px;object-fit:cover;background:#dbe5f1}
+    .project-image-link{display:block;overflow:hidden;background:#dbe5f1}
+    .project-image-link img{transition:transform .25s ease}
+    .project-image-link:hover img{transform:scale(1.035)}
+    .trust-reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .reason{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}
+    .reason .reason-icon{width:42px;height:42px;border-radius:12px;background:#eaf4ff;color:#0878dc;display:grid;place-items:center;font-size:20px;margin-bottom:12px}
+    .reason h3{font-size:15px;color:var(--navy);margin-bottom:7px}
+    .reason p{font-size:12px;color:var(--muted)}
+    .contact-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}
+    .contact-actions a{display:inline-flex;align-items:center;justify-content:center;padding:9px 13px;border-radius:99px;font-size:11px;font-weight:700}
+    .contact-actions .call{background:#ffffff18;border:1px solid #ffffff44;color:#fff}
+    .contact-actions .wa{background:#16865b;color:#fff}
+
     .project-copy{padding:18px}
     .project-copy small{color:#a87900;font-weight:800;font-size:10px;letter-spacing:1px;text-transform:uppercase}
     .project-copy h3{color:var(--navy);font-size:16px;margin:5px 0}
@@ -140,7 +159,7 @@
       .hero-grid{grid-template-columns:1fr;padding:55px 0 75px}.hero-copy{max-width:720px}.portrait-area{min-height:390px}
       .portrait-frame{width:320px;height:320px}.portrait-ring{width:340px;height:340px}
       .about-grid,.contact-grid{grid-template-columns:1fr;gap:25px}
-      .capabilities{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}
+      .capabilities{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.trust-reasons{grid-template-columns:repeat(2,1fr)}
       .project-grid{grid-template-columns:repeat(2,1fr)}
     }
     @media(max-width:580px){
@@ -150,7 +169,7 @@
       .portrait-note{left:0;bottom:12px;font-size:10px}.trust-grid{grid-template-columns:repeat(2,1fr);gap:17px}
       .trust-item:nth-child(2){border:0}.trust-item strong{font-size:24px}
       section{padding:65px 0}.about{padding-top:85px}
-      .capabilities,.steps,.project-grid,.experience-grid{grid-template-columns:1fr}
+      .capabilities,.steps,.project-grid,.experience-grid,.trust-reasons{grid-template-columns:1fr}
       .cta-grid{align-items:flex-start;flex-direction:column}
       .form-grid{grid-template-columns:1fr}.full{grid-column:auto}
     }
@@ -165,7 +184,7 @@
         <span><strong>SYED NAJAMUDDIN</strong><small>IT &amp; TECHNOLOGY CONSULTING</small></span>
       </a>
       <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#services">Services</a><a href="#approach">How I Work</a><a href="#projects">Portfolio</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#services">Services</a><a href="#approach">How I Work</a><a href="#projects">Portfolio</a><a href="#experience">Experience</a><a href="#why-work-with-me">Why Work With Me</a><a href="#contact">Contact</a>
       </nav>
       <a class="nav-cta" href="#contact">Discuss a Project</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -181,7 +200,7 @@
           <h2>Senior IT &amp; Technology Professional | Independent Consultant</h2>
           <p>I help organizations assess technology needs, improve IT operations, implement enterprise solutions and coordinate projects that deliver practical business value.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Discuss Your Requirement&nbsp; →</a>
+            <a class="btn btn-primary" href="#contact">Request an IT Assessment&nbsp; →</a>
             <a class="btn btn-outline" href="#services">Explore Services</a>
           </div>
           <div class="hero-tags"><span>IT Operations</span><span>Enterprise Applications</span><span>Technology Consulting</span><span>Project Coordination</span></div>
@@ -267,14 +286,14 @@
           <p>Selected portfolio examples from reporting, analytics and enterprise technology work. Client-confidential details are not disclosed.</p>
         </div>
         <div class="project-grid">
-<article class="project"><img src="assets/employee-banking-system.jpg" alt="Employee Banking System" loading="lazy"><div class="project-copy"><small>Power BI · Banking Analytics</small><h3>Employee Banking System</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
-<article class="project"><img src="assets/atm-transactions-report.jpg" alt="ATM Transactions Report" loading="lazy"><div class="project-copy"><small>Power BI · Banking Analytics</small><h3>ATM Transactions Report</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
-<article class="project"><img src="assets/demographic-report.jpg" alt="Demographic Report" loading="lazy"><div class="project-copy"><small>Power BI · Transaction Analytics</small><h3>Demographic Report</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
-<article class="project"><img src="assets/atm-cash-management.jpg" alt="ATM Cash Management" loading="lazy"><div class="project-copy"><small>Power BI · Cash Monitoring</small><h3>ATM Cash Management</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
-<article class="project"><img src="assets/british-airways-review.png" alt="British Airways Review" loading="lazy"><div class="project-copy"><small>Tableau · BA Insights</small><h3>British Airways Review</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
-<article class="project"><img src="assets/car-sales-dashboard.png" alt="Car Sales Dashboard" loading="lazy"><div class="project-copy"><small>Power BI · Sales Analytics</small><h3>Car Sales Dashboard</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
-<article class="project"><img src="assets/ev-population-analysis.png" alt="EV Population Analysis" loading="lazy"><div class="project-copy"><small>Tableau · Data Analysis</small><h3>EV Population Analysis</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
-<article class="project"><img src="assets/human-resource-dashboard.jpg" alt="Human Resource Dashboard" loading="lazy"><div class="project-copy"><small>Power BI · HR Analytics</small><h3>Human Resource Dashboard</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/employee-banking-system.jpg" target="_blank" rel="noopener" aria-label="Open full-size Employee Banking System dashboard image"><img src="assets/employee-banking-system.jpg" alt="Employee Banking System" loading="lazy"></a><div class="project-copy"><small>Power BI · Banking Analytics</small><h3>Employee Banking System</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/atm-transactions-report.jpg" target="_blank" rel="noopener" aria-label="Open full-size ATM Transactions Report dashboard image"><img src="assets/atm-transactions-report.jpg" alt="ATM Transactions Report" loading="lazy"></a><div class="project-copy"><small>Power BI · Banking Analytics</small><h3>ATM Transactions Report</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/demographic-report.jpg" target="_blank" rel="noopener" aria-label="Open full-size Demographic Report dashboard image"><img src="assets/demographic-report.jpg" alt="Demographic Report" loading="lazy"></a><div class="project-copy"><small>Power BI · Transaction Analytics</small><h3>Demographic Report</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/atm-cash-management.jpg" target="_blank" rel="noopener" aria-label="Open full-size ATM Cash Management dashboard image"><img src="assets/atm-cash-management.jpg" alt="ATM Cash Management" loading="lazy"></a><div class="project-copy"><small>Power BI · Cash Monitoring</small><h3>ATM Cash Management</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/british-airways-review.png" target="_blank" rel="noopener" aria-label="Open full-size British Airways Review dashboard image"><img src="assets/british-airways-review.png" alt="British Airways Review" loading="lazy"></a><div class="project-copy"><small>Tableau · BA Insights</small><h3>British Airways Review</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/car-sales-dashboard.png" target="_blank" rel="noopener" aria-label="Open full-size Car Sales Dashboard dashboard image"><img src="assets/car-sales-dashboard.png" alt="Car Sales Dashboard" loading="lazy"></a><div class="project-copy"><small>Power BI · Sales Analytics</small><h3>Car Sales Dashboard</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/ev-population-analysis.png" target="_blank" rel="noopener" aria-label="Open full-size EV Population Analysis dashboard image"><img src="assets/ev-population-analysis.png" alt="EV Population Analysis" loading="lazy"></a><div class="project-copy"><small>Tableau · Data Analysis</small><h3>EV Population Analysis</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
+<article class="project"><a class="project-image-link" href="assets/human-resource-dashboard.jpg" target="_blank" rel="noopener" aria-label="Open full-size Human Resource Dashboard dashboard image"><img src="assets/human-resource-dashboard.jpg" alt="Human Resource Dashboard" loading="lazy"></a><div class="project-copy"><small>Power BI · HR Analytics</small><h3>Human Resource Dashboard</h3><p>Selected portfolio work demonstrating practical reporting, analytics and business insight capabilities.</p></div></article>
 </div>
       </div>
     </section>
@@ -304,10 +323,28 @@
       </div>
     </section>
 
+    <section id="why-work-with-me">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">— Why Work With Me</div>
+          <h2>Experienced guidance, practical solutions and direct accountability.</h2>
+          <p>Work directly with an experienced IT professional who understands both technology environments and the business teams that depend on them.</p>
+        </div>
+        <div class="trust-reasons">
+          <article class="reason"><div class="reason-icon">✓</div><h3>30+ Years of IT Experience</h3><p>Broad professional experience across banking, automotive, retail and corporate technology environments.</p></article>
+          <article class="reason"><div class="reason-icon">▦</div><h3>Enterprise Technology Exposure</h3><p>Practical understanding of IT operations, enterprise applications, collaboration platforms, data and reporting.</p></article>
+          <article class="reason"><div class="reason-icon">◎</div><h3>Direct Consultant Engagement</h3><p>Discuss requirements directly with the principal consultant, from initial assessment through project coordination.</p></article>
+          <article class="reason"><div class="reason-icon">⇄</div><h3>Flexible Engagement Models</h3><p>Independent advisory, defined project assignments, ongoing coordination and remote support where suitable.</p></article>
+          <article class="reason"><div class="reason-icon">⚙</div><h3>Specialist Delivery Network</h3><p>Where a project needs additional skills, suitable technical specialists can be identified and coordinated against the agreed scope.</p></article>
+          <article class="reason"><div class="reason-icon">⌖</div><h3>Business-Focused Approach</h3><p>Recommendations are shaped around business requirements, practical constraints, priorities and expected outcomes.</p></article>
+        </div>
+      </div>
+    </section>
+
     <section class="cta-band">
       <div class="container cta-grid">
         <div><div class="kicker">Have an IT or technology requirement?</div><h2>Let's discuss a practical way forward.</h2><p>Whether you need an IT assessment, technology advice, project coordination or specialist implementation support, let's start with a conversation.</p></div>
-        <a class="btn btn-primary" href="#contact">Start a Conversation&nbsp; →</a>
+        <a class="btn btn-primary" href="#contact">Request an IT Assessment&nbsp; →</a>
       </div>
     </section>
 
@@ -323,13 +360,17 @@
             <div class="contact-line"><strong>WhatsApp</strong><a href="https://wa.me/923093808031" target="_blank" rel="noopener">+92 309 380 8031</a></div>
             <div class="contact-line"><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/syednajamuddin/" target="_blank" rel="noopener">linkedin.com/in/syednajamuddin</a></div>
             <div class="contact-line"><strong>YouTube</strong><a href="https://www.youtube.com/@PBIRSTalk" target="_blank" rel="noopener">https://www.youtube.com/@PBIRSTalk</a></div>
+            <div class="contact-actions">
+              <a class="call" href="tel:+923352417122">Call Mobile</a>
+              <a class="wa" href="https://wa.me/923093808031" target="_blank" rel="noopener">Message on WhatsApp</a>
+            </div>
           </div>
           <form class="contact-form" id="contactForm">
             <h3>Project enquiry</h3>
             <div class="form-grid">
               <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
               <div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-              <div class="full"><label for="subject">What do you need help with?</label><select id="subject" name="subject"><option>IT consulting / advisory</option><option>IT operations / infrastructure</option><option>Enterprise applications / SharePoint</option><option>Business intelligence / reporting</option><option>Automation / digital transformation</option><option>Project coordination / delivery</option><option>Other requirement</option></select></div>
+              <div class="full"><label for="subject">What do you need help with?</label><select id="subject" name="subject"><option>IT assessment</option><option>IT consulting / advisory</option><option>IT operations / infrastructure</option><option>Enterprise applications / SharePoint</option><option>Business intelligence / reporting</option><option>Automation / digital transformation</option><option>Project coordination / delivery</option><option>Other requirement</option></select></div>
               <div class="full"><label for="message">Briefly describe your requirement</label><textarea id="message" name="message" required></textarea></div>
             </div>
             <button class="btn btn-primary" type="submit">Prepare Email Enquiry&nbsp; →</button>
