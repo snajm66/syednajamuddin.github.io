@@ -52,10 +52,11 @@
     .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin:28px 0}
     .hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}
     .hero-tags span{border:1px solid #ffffff35;background:#ffffff0b;color:#dbe9f8;padding:7px 11px;border-radius:99px;font-size:11px}
-    .portrait-area{min-height:440px;display:flex;align-items:end;justify-content:center;position:relative}
-    .portrait-ring{position:absolute;width:390px;height:390px;border:2px solid #e6b52e88;border-radius:50%;bottom:15px;right:7%;box-shadow:0 0 0 18px #08b9d612,0 0 0 40px #0878dc12}
-    .portrait{position:relative;z-index:2;width:min(100%,420px);max-height:510px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 20px 35px #0008)}
-    .portrait-note{position:absolute;z-index:3;bottom:35px;left:0;background:#fff;color:var(--navy);border-left:4px solid var(--gold);border-radius:12px;padding:13px 17px;box-shadow:var(--shadow);font-size:12px}
+    .portrait-area{min-height:440px;display:flex;align-items:center;justify-content:center;position:relative}
+    .portrait-ring{position:absolute;width:370px;height:370px;left:50%;top:50%;transform:translate(-50%,-50%);border:2px solid #e6b52eaa;border-radius:50%;box-shadow:0 0 0 15px #08b9d612,0 0 0 34px #0878dc12}
+    .portrait-frame{position:relative;z-index:2;width:350px;height:350px;max-width:88vw;max-height:88vw;border-radius:50%;overflow:hidden;border:3px solid #08b9d6;background:radial-gradient(circle at 50% 35%,#174a78,#071a36 72%);box-shadow:0 18px 40px #0007}
+    .portrait{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 15px #0006)}
+    .portrait-note{position:absolute;z-index:3;bottom:8px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:var(--navy);border-left:4px solid var(--gold);border-radius:12px;padding:10px 15px;box-shadow:var(--shadow);font-size:11px}
     .portrait-note strong{display:block;font:700 14px Poppins}
     .trust-strip{margin-top:-42px;position:relative;z-index:4}
     .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:17px;box-shadow:var(--shadow);padding:23px 15px;border:1px solid var(--line)}
@@ -137,7 +138,7 @@
       .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#071a36;padding:20px 4%;flex-direction:column;align-items:flex-start;gap:15px;border-top:1px solid #ffffff20}
       .nav-links.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}
       .hero-grid{grid-template-columns:1fr;padding:55px 0 75px}.hero-copy{max-width:720px}.portrait-area{min-height:390px}
-      .portrait{max-height:430px}.portrait-ring{width:330px;height:330px;right:calc(50% - 165px)}
+      .portrait-frame{width:320px;height:320px}.portrait-ring{width:340px;height:340px}
       .about-grid,.contact-grid{grid-template-columns:1fr;gap:25px}
       .capabilities{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}
       .project-grid{grid-template-columns:repeat(2,1fr)}
@@ -145,7 +146,7 @@
     @media(max-width:580px){
       .topbar .container{justify-content:center;text-align:center}.brand strong{font-size:14px}
       .hero h1{letter-spacing:-1.5px}.hero-grid{padding-top:42px}.portrait-area{min-height:330px}
-      .portrait{max-height:350px}.portrait-ring{width:270px;height:270px;right:calc(50% - 135px)}
+      .portrait-frame{width:280px;height:280px}.portrait-ring{width:300px;height:300px}
       .portrait-note{left:0;bottom:12px;font-size:10px}.trust-grid{grid-template-columns:repeat(2,1fr);gap:17px}
       .trust-item:nth-child(2){border:0}.trust-item strong{font-size:24px}
       section{padding:65px 0}.about{padding-top:85px}
@@ -187,7 +188,9 @@
         </div>
         <div class="portrait-area">
           <div class="portrait-ring"></div>
-          <img class="portrait" src="assets/syed-najamuddin-profile.png" alt="Portrait of Syed Najamuddin" onerror="this.style.display='none'">
+          <div class="portrait-frame">
+            <img class="portrait" src="assets/syed-najamuddin-profile.png" alt="Portrait of Syed Najamuddin" onerror="this.style.display='none'">
+          </div>
           <div class="portrait-note"><strong>Syed Najamuddin</strong>Founder-led consulting &amp; project delivery</div>
         </div>
       </div>
@@ -316,10 +319,10 @@
             <h3>Syed Najamuddin</h3>
             <p>IT &amp; Technology Consulting · Karachi, Pakistan</p>
             <div class="contact-line"><strong>Email</strong><a href="mailto:snajm66@proton.me">snajm66@proton.me</a></div>
-            <div class="contact-line"><strong>Phone / WhatsApp</strong><a href="https://wa.me/923352417122" target="_blank" rel="noopener">+92 335 241 7122</a></div>
+            <div class="contact-line"><strong>Phone</strong><a href="tel:+923352417122">+92 335 241 7122</a></div>
+            <div class="contact-line"><strong>WhatsApp</strong><a href="https://wa.me/923093808031" target="_blank" rel="noopener">+92 309 380 8031</a></div>
             <div class="contact-line"><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/syednajamuddin/" target="_blank" rel="noopener">linkedin.com/in/syednajamuddin</a></div>
-            <div class="contact-line"><strong>YouTube</strong><a href="https://www.youtube.com/@PBIRSTalk" target="_blank" rel="noopener">Power BI Talk with Syed</a></div>
-            <div class="contact-line"><strong>Specialist BI resource</strong><a href="https://www.powerbihelper.com" target="_blank" rel="noopener">www.powerbihelper.com</a></div>
+            <div class="contact-line"><strong>YouTube</strong><a href="https://www.youtube.com/@PBIRSTalk" target="_blank" rel="noopener">https://www.youtube.com/@PBIRSTalk</a></div>
           </div>
           <form class="contact-form" id="contactForm">
             <h3>Project enquiry</h3>
@@ -341,7 +344,7 @@
     <div class="container footer-row">
       <div><div class="footer-brand">SYED <span>NAJAMUDDIN</span></div><div>IT &amp; Technology Consulting</div></div>
       <div>© <span id="year"></span> Syed Najamuddin. All rights reserved.</div>
-      <div class="socials"><a href="https://www.linkedin.com/in/syednajamuddin/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@PBIRSTalk" target="_blank" rel="noopener">YouTube</a><a href="mailto:snajm66@proton.me">Email</a></div>
+      <div class="socials"><a href="https://www.linkedin.com/in/syednajamuddin/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@PBIRSTalk" target="_blank" rel="noopener">youtube.com/@PBIRSTalk</a><a href="mailto:snajm66@proton.me">Email</a></div>
     </div>
   </footer>
 
